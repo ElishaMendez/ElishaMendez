@@ -6,7 +6,7 @@ I'm pursuing a career in healthcare analytics and am particularly interested in 
 
 ## What I’m Currently Working On
 - Building expertise in SQL, Excel, and Power BI to analyze data, create dashboards, and support data-driven decision-making.
-- Exploring process improvement, workflow optimization, and Lean methodologies to identify operational efficiencies and improve performance.
+- Exploring industrial engineering concepts such as process improvement, operations research, systems optimization, and Lean methodologies to drive operational efficiency.
 - Developing projects focused on healthcare operations, workforce planning, and business analytics to solve real-world operational challenges.
 
 ## Portfolio Website
