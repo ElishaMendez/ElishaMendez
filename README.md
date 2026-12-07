@@ -1,10 +1,13 @@
 ## Hey, I’m Eli
 
-I’m a senior at the University of Central Florida finishing my B.G.S. in General Studies with a Minor in Health Administration. I have a strong background in pharmacy operations and scheduling analysis, and I’m working toward becoming a healthcare analyst.
-I’m especially interested in healthcare operations—workflow optimization, scheduling, inventory management, and anything that involves data analytics.
+I'm a graduate of the University of Central Florida (UCF) with a Bachelor of General Studies and a Minor in Health Administration. My professional background is in pharmacy operations, workforce scheduling, and healthcare support services, where I've developed a strong interest in improving processes and solving operational challenges.
+
+I'm pursuing a career in healthcare analytics and am particularly interested in the intersection of healthcare operations, industrial engineering, and data analytics. Areas that excite me include process improvement, workflow optimization, workforce planning, operations research, inventory and supply chain management, performance measurement, and using data to drive better decisions.
 
 ## What I’m Currently Working On
-I’m building my skills in SQL, Excel, and Power BI, and learning how to use GitHub to share and track the projects I’m creating along the way.
+- Building expertise in SQL, Excel, and Power BI to analyze data, create dashboards, and support data-driven decision-making.
+- Exploring process improvement, workflow optimization, and Lean methodologies to identify operational efficiencies and improve performance.
+- Developing projects focused on healthcare operations, workforce planning, and business analytics to solve real-world operational challenges.
 
 ## Portfolio Website
 <a href="https://elishamendez.github.io/Portfolio2/#">Visit Portfolio</a>
